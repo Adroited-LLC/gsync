@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "GSync",
+  "version": "0.2.0",
+  "identifier": "com.matt.gsync",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "GSync",
+        "width": 420,
+        "height": 640,
+        "minWidth": 380,
+        "minHeight": 520,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "rpm", "appimage"],
+    "category": "Utility",
+    "shortDescription": "Unofficial Linux client for Google Drive",
+    "longDescription": "Unofficial Linux client for Google Drive backed by rclone: streaming FUSE mount with selective offline folders, tray status, and account management.",
+    "linux": {
+      "deb": {
+        "depends": ["rclone", "fuse3"],
+        "files": {
+          "/etc/xdg/autostart/gsync-autostart.desktop": "packaging/gsync-autostart.desktop"
+        }
+      },
+      "rpm": {
+        "depends": ["rclone", "fuse3"],
+        "files": {
+          "/etc/xdg/autostart/gsync-autostart.desktop": "packaging/gsync-autostart.desktop"
+        }
+      }
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

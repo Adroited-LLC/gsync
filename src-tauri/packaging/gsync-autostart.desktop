@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=GSync
+Comment=Unofficial client for Google Drive (starts hidden in the tray)
+Exec=gsync --hidden
+Icon=gsync
+Terminal=false
+X-GNOME-Autostart-enabled=true
