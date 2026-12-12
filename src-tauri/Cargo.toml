@@ -1,6 +1,6 @@
 [package]
 name = "gsync"
-version = "0.2.0"
+version = "0.2.1"
 description = "Unofficial Linux client for Google Drive, powered by rclone"
 authors = ["Matt"]
 edition = "2021"
